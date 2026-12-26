@@ -1,0 +1,11 @@
+# Media (copyrighted — add your own locally, don't commit)
+*.mp4
+*.mov
+*.gif
+*.webm
+
+# Build artifacts
+*.bin
+build/
+*.elf
+*.map
